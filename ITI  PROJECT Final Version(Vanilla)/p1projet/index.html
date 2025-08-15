@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dreamer — Property Detail</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#" class="logo" aria-label="Dreamer home">Dreamer</a>
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Buy</a></li>
+        <li><a href="#">Rent</a></li>
+        <li><a href="#">Sell</a></li>
+        <li><a href="#">Find Agent</a></li>
+        <li><a href="#">Get Loan</a></li>
+        <li><a href="#">About Us</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-outline" href="#">Log in</a>
+      <a class="btn btn-primary" href="#">Sign up</a>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="#">California</a></li>
+      <li><a href="#">San Diego</a></li>
+      <li aria-current="page">1413 Las Palmas Ave, Billings, MT 59105</li>
+    </ol>
+  </nav>
+</div>
+
+<main class="container layout">
+  <section class="listing-main">
+    <section class="gallery" aria-label="Property gallery">
+      <figure class="gallery-hero">
+        <img src="p.jpg" alt="Modern family house exterior" />
+        <figcaption class="gallery-counter">1 / 5</figcaption>
+      </figure>
+      <div class="gallery-thumbs">
+        <img src="pp.jpg" alt="Living room" />
+        <img src="ppp.jpg" alt="Kitchen" />
+        <img src="pppp.jpg" alt="Bedroom" />
+        <img src="ppppp.jpg" alt="Bathroom" />
+        <img src="p.jpg" alt="Exterior" />
+      </div>
+      <div class="gallery-controls" aria-hidden="true">
+        <button class="icon-btn" aria-label="Previous image">&#10094;</button>
+        <button class="icon-btn" aria-label="Next image">&#10095;</button>
+      </div>
+    </section>
+
+    <section class="summary card" aria-label="Listing summary">
+      <div class="summary-top">
+        <div>
+          <div class="label">For Sale</div>
+          <h2 class="price" data-price="359900">$359,900</h2>
+          <p class="address">1413 Las Palmas Ave, Billings, MT 59105</p>
+          <a class="link" href="#">Multi-Family Home</a>
+        </div>
+      </div>
+      <ul class="quick-facts" aria-label="Property facts">
+        <li><span aria-hidden="true">🛏</span> <strong>3</strong> beds</li>
+        <li><span aria-hidden="true">🛁</span> <strong>2</strong> baths</li>
+        <li><span aria-hidden="true">📐</span> <strong>1,500</strong> sqft</li>
+      </ul>
+      <div class="summary-actions">
+        <a class="btn btn-primary" href="#">Virtual Tour</a>
+        <a class="btn btn-light" href="#">Get Direction</a>
+      </div>
+    </section>
+
+    <section class="card" id="about">
+      <h3>About the Property</h3>
+      <p>
+        A multi-family home, also known as a duplex, triplex, or multi-unit building, is a residential property that contains more than one separate living space. Typically with separate entrances for each unit.
+      </p>
+    </section>
+
+    <section class="card" id="features">
+      <h3>Property Features</h3>
+      <div class="features-grid">
+        <div class="feature-group">
+          <h4>Exterior and Lot Features</h4>
+          <ul>
+            <li>Single family residence</li>
+            <li>Lot Size Acres: 0.245</li>
+            <li>Topography: Level</li>
+            <li>Lot Size Square Feet: 10,857</li>
+            <li>Association: No</li>
+          </ul>
+        </div>
+        <div class="feature-group">
+          <h4>Interior and Lot Features</h4>
+          <ul>
+            <li>Single family residence</li>
+            <li>Lot Size Acres: 0.245</li>
+            <li>Topography: Level</li>
+            <li>Lot Size Square Feet: 10,857</li>
+            <li>Association: No</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="neighborhood">
+      <h3>Neighborhood</h3>
+      <div class="map-embed">
+        <iframe title="Map" loading="lazy" src="https://maps.google.com/maps?q=San%20Jose%2C%20California&t=&z=9&ie=UTF8&iwloc=&output=embed"></iframe>
+      </div>
+    </section>
+
+    <!-- Property Nearby -->
+    <section class="nearby-section">
+      <h2>Property Nearby</h2>
+      <p class="subtext">3 of 12 homes</p>
+      <div class="property-grid">
+        <div class="property-card">
+          <span class="badge">For Sale</span>
+          <img src="p.jpg" alt="Property">
+          <h3>$359,900</h3>
+          <p>1413 Las Palmas Ave, Billings, MT 59105</p>
+          <div class="property-info">
+            <span>3 beds</span>
+            <span>2 bath</span>
+            <span>1500 sqft</span>
+          </div>
+        </div>
+        <div class="property-card">
+          <span class="badge">For Sale</span>
+          <img src="p.jpg" alt="Property">
+          <h3>$359,900</h3>
+          <p>1413 Las Palmas Ave, Billings, MT 59105</p>
+          <div class="property-info">
+            <span>3 beds</span>
+            <span>2 bath</span>
+            <span>1500 sqft</span>
+          </div>
+        </div>
+        <div class="property-card">
+          <span class="badge">For Sale</span>
+          <img src="p.jpg" alt="Property">
+          <h3>$359,900</h3>
+          <p>1413 Las Palmas Ave, Billings, MT 59105</p>
+          <div class="property-info">
+            <span>3 beds</span>
+            <span>2 bath</span>
+            <span>1500 sqft</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Agents Nearby -->
+    <section class="nearby-section">
+      <h2>Agents Nearby</h2>
+      <p class="subtext">Connect with a Qualified and Skilled Real Estate Agent to Help You Achieve Your Property Goals.</p>
+      <div class="agent-grid">
+        <div class="agent-card">
+          <img src="pp.jpg" alt="Agent">
+          <h3>Chester B. Erwin</h3>
+          <p>Real Estate Broker</p>
+          <p>Agent ID: #104501208961</p>
+          <p>⭐ 4.6</p>
+          <div class="agent-actions">
+            <button class="btn btn-light">Zillow Ltd</button>
+            <button class="btn btn-primary">Chat</button>
+          </div>
+        </div>
+        <div class="agent-card">
+          <img src="pp.jpg" alt="Agent">
+          <h3>Chester B. Erwin</h3>
+          <p>Real Estate Broker</p>
+          <p>Agent ID: #104501208961</p>
+          <p>⭐ 4.6</p>
+          <div class="agent-actions">
+            <button class="btn btn-light">Zillow Ltd</button>
+            <button class="btn btn-primary">Chat</button>
+          </div>
+        </div>
+        <div class="agent-card">
+          <img src="pp.jpg" alt="Agent">
+          <h3>Chester B. Erwin</h3>
+          <p>Real Estate Broker</p>
+          <p>Agent ID: #104501208961</p>
+          <p>⭐ 4.6</p>
+          <div class="agent-actions">
+            <button class="btn btn-light">Zillow Ltd</button>
+            <button class="btn btn-primary">Chat</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <aside class="agent-sidebar">
+    <section class="card agent-card">
+      <div class="agent-header">
+        <img class="agent-avatar" src="pp.jpg" alt="Portrait of Chester B. Erwin" />
+        <div>
+          <h3 class="agent-name">Chester B. Erwin</h3>
+          <p class="agent-role">Real Estate Broker</p>
+          <p class="agent-meta">Agent ID: <span>054032068</span> • <span aria-label="rating">★ 4.6</span></p>
+        </div>
+      </div>
+      <form class="agent-form" action="#" method="post">
+        <div class="field">
+          <label for="fullName">Full Name</label>
+          <input id="fullName" name="fullName" type="text" placeholder="Mr. X" required />
+        </div>
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" placeholder="name@email.com" required />
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="07956 123 456" />
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="3" placeholder="Write your message"></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Email Agent</button>
+          <button type="button" class="btn btn-light">Book An Appointment</button>
+        </div>
+      </form>
+    </section>
+  </aside>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <h2>Personalize Help from <br> Real Estate Agents</h2>
+    <p>Real estate agents can provide personalized help to their clients, allowing them to find the perfect home for their needs.</p>
+    <div class="footer-search">
+      <select>
+        <option>Agent</option>
+        <option>Broker</option>
+        <option>Agency</option>
+      </select>
+      <input type="text" placeholder="City, Zip, Address" />
+      <button class="search-btn">🔍</button>
+    </div>
+  </div>
+  <div class="footer-links">
+    <div>
+      <h4>Join us Today</h4>
+      <ul>
+        <li><a href="#">Become an Agent</a></li>
+        <li><a href="#">Get referrals</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Our Mission</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Site Map</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="#">Education</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Seller and Buyer Info</a></li>
+        <li><a href="#">Fair Housing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Popular Market</h4>
+      <ul>
+        <li><a href="#">Miami Real Estate</a></li>
+        <li><a href="#">Dallas Real Estate</a></li>
+        <li><a href="#">Los Angeles Real Estate</a></li>
+        <li><a href="#">San Francisco Real Estate</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="social-icons">
+      <a href="#">in</a>
+      <a href="#">tw</a>
+      <a href="#">fb</a>
+      <a href="#">yt</a>
+      <a href="#">ig</a>
+    </div>
+    <p>Copyright © <span id="year"></span> Dreamer Real Estate LLC. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

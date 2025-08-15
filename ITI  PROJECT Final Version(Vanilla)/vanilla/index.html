@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dreamer Real Estate</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles.css">
+    <!-- Flaticon Solid Style UIcons -->
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-straight/css/uicons-solid-straight.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-bold-rounded/css/uicons-bold-rounded.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<script>
+
+</script>
+
+<body>
+    <div class="main-container">
+        <main>
+            <nav class="navbar">
+                <div class="navbar-logo">Dreamer</div>
+
+                   <div class="menu-toggle" id="mobile-menu">
+                        ☰
+                    </div>
+
+                <ul class="navbar-links">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">Buy</a></li>
+                    <li><a href="/">Rent</a></li>
+                    <li><a href="/">Sell</a></li>
+                    <li><a href="../AgentPage.html">Find Agent</a></li>
+                    <li><a href="/">Get Loan</a></li>
+                    <li><a href=../AgentPage.html">About Us</a></li>
+                </ul>
+                <div class="button">
+                    <button class="signup">
+                        <i class="fi fi-ss-user-add"></i>
+                        Sign up
+                    </button>
+                </div>
+
+            </nav>
+
+            <section class="map-section">
+                <div class="map-wrapper" id="map"></div>
+            </section>
+
+            <div class="filters">
+                    <div class="search">
+                        <input type="text" placeholder="City / Zip / Address" class="search-input" id="search-input">
+                        <button class="search-button" id="search-btn">
+                            <i class="fi fi-br-search"></i>
+                        </button>
+                </div>
+
+
+                <select class="filter-select" id="status">
+                    <option value="">For Sale</option>
+                    <option value="rent">For Rent</option>
+                </select>
+
+                <select class="filter-select" id="price">
+                    <option value="">Price</option>
+                    <option value="0-500">Under $500K</option>
+                    <option value="500-1000">$500K–$1M</option>
+                </select>
+
+                <select class="filter-select" id="beds">
+                    <option value="">Beds</option>
+                    <option value="1">1+</option>
+                    <option value="2">2+</option>
+                    <option value="3">3+</option>
+                </select>
+
+                <select class="filter-select" id="baths">
+                    <option value="">Baths</option>
+                    <option value="1">1+</option>
+                    <option value="2">2+</option>
+                    <option value="3">3+</option>
+                </select>
+
+                <button class="filter-btn">More Filters</button>
+                <button class="save-search-btn">Save Search</button>
+            </div>
+
+            <div class="list-title">
+                <h2>Real Estate & Homes For Sale</h2>
+                <p>12 of 143 Homes</p>
+            </div>
+
+            <div class="cards-section" id="cards-container">
+
+            </div>
+
+                
+            </div>
+        </main>
+    </div>
+    <footer class="footer">
+                    <div class="footer-top">
+                        <h2>Personalize Help from <br /> Real Estate Agents</h2>
+                        <p>
+                        Real estate agents can provide personalized help to their clients, 
+                        allowing them to find the perfect home for their needs.
+                        </p>
+
+                        <div class="footer-search">
+                        <select class="footer-select">
+                            <option>Agent</option>
+                            <option>Broker</option>
+                            <option>Agency</option>
+                        </select>
+                        <input type="text" placeholder="City, Zip, Address" />
+                        <button class="search-btn"><i class="fi fi-br-search"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="footer-links">
+                        <div>
+                        <h4>Join us Today</h4>
+                        <a href="#">Become an Agent</a>
+                        <a href="#">Get referrals</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Our Mission</a>
+                        </div>
+                        <div>
+                        <h4>Company</h4>
+                        <a href="#">About Us</a>
+                        <a href="#">Contact Us</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Site Map</a>
+                        </div>
+                        <div>
+                        <h4>Resources</h4>
+                        <a href="#">Education</a>
+                        <a href="#">Press</a>
+                        <a href="#">Seller and Buyer Info</a>
+                        <a href="#">Fair Housing</a>
+                        </div>
+                        <div>
+                        <h4>Popular Market</h4>
+                        <a href="#">Miami Real Estate</a>
+                        <a href="#">Dallas Real Estate</a>
+                        <a href="#">Los Angeles Real Estate</a>
+                        <a href="#">San Francisco Real Estate</a>
+                        </div>
+                    </div>
+
+                    <div class="footer-bottom">
+                        <h3>Find Us</h3>
+                        <div class="socials">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>    
+                        </div>
+                        <p class="legal-text">
+                        Copyright © 2022 Dreamer Real Estate LLC. All rights reserved. 
+                        The Dreamer brand and logo are registered trademarks of Dreamer Real Estate LLC. 
+                        We fully support the principles of the Fair Housing Act and the Equal Opportunity Act. 
+                        Each of our offices is independently owned and operated. 
+                        While we strive to ensure that our listings are accurate, we cannot guarantee their reliability.
+                        </p>
+                    </div>
+        </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        // Initialize the map
+        document.addEventListener('DOMContentLoaded', function() {
+            const map = L.map('map').setView([30.0444, 31.2357], 13);
+            
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                attribution: '&copy; OpenStreetMap contributors'
+            }).addTo(map);
+
+            // Add favorite button functionality
+            const favoriteButtons = document.querySelectorAll('.card-favorite-btn');
+            favoriteButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    this.textContent = this.textContent === '♡' ? '♥' : '♡';
+                    if (this.textContent === '♥') {
+                        this.style.color = '#ff6b6b';
+                    } else {
+                        this.style.color = '#666';
+                    }
+                });
+            });
+        });
+
+        const menuToggle = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.navbar-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+
+        const searchInput = document.getElementById('search-input');
+        const searchResults = document.getElementById('search-results');
+
+        
+
+
+
+
+
+
+
+  const properties = [
+    {
+        status: "For Sale",
+        price: "$450,000",
+        img: "https://images.unsplash.com/photo-1568605114967-8130f3a36994",
+        location: "1413 Las Palmas Ave, Billings, MT 59102",
+        beds: 4,
+        baths: 3,
+        sqft: 2800
+    },
+    {
+        status: "For Rent",
+        price: "$2,200/mo",
+        img: "https://images.unsplash.com/photo-1572120360610-d971b9d7767c",
+        location: "220 Ocean View Blvd, Santa Cruz, CA 95060",
+        beds: 2,
+        baths: 2,
+        sqft: 1600
+    },
+    {
+        status: "For Sale",
+        price: "$1,250,000",
+        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMY_dW8roFBgEfqo_uKyFmB9CXSxrZYfV1-w&s",
+        location: "17 Maplewood Dr, Austin, TX 73301",
+        beds: 5,
+        baths: 4,
+        sqft: 4200
+    },
+    {
+        status: "For Sale",
+        price: "$799,900",
+        img: "https://images.unsplash.com/photo-1572120360610-d971b9d7767c",
+        location: "58 Pine Ridge Rd, Denver, CO 80202",
+        beds: 3,
+        baths: 3,
+        sqft: 2400
+    },
+    {
+        status: "For Rent",
+        price: "$1,800/mo",
+        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMY_dW8roFBgEfqo_uKyFmB9CXSxrZYfV1-w&s",
+        location: "91 Sunset Blvd, Miami, FL 33139 , united states",
+        beds: 2,
+        baths: 1,
+        sqft: 1400
+    },
+    {
+        status: "For Sale",
+        price: "$2,450,000",
+        img: "https://images.unsplash.com/photo-1568605114967-8130f3a36994",
+        location: "12 Oak Meadow Ln, Beverly Hills, CA 90210",
+        beds: 6,
+        baths: 5,
+        sqft: 6000
+    },
+    {
+        status: "For Rent",
+        price: "$1,800/mo",
+        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMY_dW8roFBgEfqo_uKyFmB9CXSxrZYfV1-w&s",
+        location: "91 Sunset Blvd, Miami, FL 33139 , united states",
+        beds: 2,
+        baths: 1,
+        sqft: 1400
+    },
+    {
+        status: "For Rent",
+        price: "$1,800/mo",
+        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMY_dW8roFBgEfqo_uKyFmB9CXSxrZYfV1-w&s",
+        location: "91 Sunset Blvd, Miami, FL 33139 , united states",
+        beds: 2,
+        baths: 1,
+        sqft: 1400
+    },
+];
+
+
+
+    function renderProperties(list) {
+            const container = document.getElementById('cards-container');
+            container.innerHTML = '';
+
+            list.forEach(prop => {
+                const card = document.createElement('div');
+                card.classList.add('property-card');
+                card.innerHTML = `
+                    <div class="card-image">
+                        <div class="card-sale-badge">${prop.status}</div>
+                        <div class="card-favorite-btn">♡</div>
+                        <div class="card-price-badge">${prop.price}</div>
+                        <img src="${prop.img}" alt="Property">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-location">${prop.location}</div>
+                        <div class="card-details">
+                            <span><i class="fa-solid fa-bed"></i> ${prop.beds} Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> ${prop.baths} Baths</span>
+                            <span><i class="fa-regular fa-square"></i> ${prop.sqft} sqft</span>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+
+            document.querySelectorAll('.card-favorite-btn').forEach(button => {
+                button.addEventListener('click', function() {
+                    this.textContent = this.textContent === '♡' ? '♥' : '♡';
+                    this.style.color = this.textContent === '♥' ? '#ff6b6b' : '#666';
+                });
+            });
+        }
+
+       
+        document.addEventListener('DOMContentLoaded', () => {
+            renderProperties(properties); 
+
+            const searchInput = document.getElementById('search-input');
+            const searchButton = document.getElementById('search-btn');
+            const statusSelect = document.getElementById('status');
+            const priceSelect = document.getElementById('price');
+            const bedsSelect = document.getElementById('beds');
+            const bathsSelect = document.getElementById('baths');
+
+            function applyFilters() {
+                const searchQuery = searchInput.value.trim().toLowerCase();
+                const statusValue = statusSelect.value;
+                const priceValue = priceSelect.value;
+                const bedsValue = bedsSelect.value ? parseInt(bedsSelect.value) : null;
+                const bathsValue = bathsSelect.value ? parseInt(bathsSelect.value) : null;
+
+                let filtered = properties.filter(prop => {
+                    // Search filter
+                    if (searchQuery && !prop.location.toLowerCase().includes(searchQuery)) {
+                        return false;
+                    }
+
+                    // Status filter
+                    if (statusValue && prop.status.toLowerCase() !== (statusValue === 'rent' ? 'for rent' : 'for sale')) {
+                        return false;
+                    }
+
+                    // Price filter (convert price to number)
+                    if (priceValue) {
+                        let minPrice = 0, maxPrice = Infinity;
+                        if (priceValue.includes('-')) {
+                            const parts = priceValue.split('-');
+                            minPrice = parseInt(parts[0]) * 1000;
+                            maxPrice = parseInt(parts[1]) * 1000;
+                        }
+                        let propPrice = parseInt(prop.price.replace(/[^0-9]/g, ''));
+                        if (prop.price.includes('/mo')) {
+                            propPrice = propPrice * 12; // Convert rent to yearly for comparison
+                        }
+                        if (propPrice < minPrice || propPrice > maxPrice) {
+                            return false;
+                        }
+                    }
+
+                    // Beds filter
+                    if (bedsValue && prop.beds < bedsValue) {
+                        return false;
+                    }
+
+                    // Baths filter
+                    if (bathsValue && prop.baths < bathsValue) {
+                        return false;
+                    }
+
+                    return true;
+                });
+
+                renderProperties(filtered);
+            }
+
+            // Event listeners for all filters
+            searchButton.addEventListener('click', applyFilters);
+            searchInput.addEventListener('keyup', e => {
+                if (e.key === 'Enter') applyFilters();
+            });
+            statusSelect.addEventListener('change', applyFilters);
+            priceSelect.addEventListener('change', applyFilters);
+            bedsSelect.addEventListener('change', applyFilters);
+            bathsSelect.addEventListener('change', applyFilters);
+        });
+
+    </script>
+</body>
+</html>

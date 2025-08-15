@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mortgage Calculator</title>
+    <link rel="stylesheet" href="style.css">
+       <script src="script.js"></script>
+       
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+   
+    <header>
+        <div class="logo">Dreamer</div>
+        <nav>
+           <a href="Homepage.html"> Home</a>
+           <a href="vanilla/index.html">Buy</a>
+            <a href="vanilla/index.html">Rent</a>
+           <a href="p1projet/index.html">Sell</a>
+            <div class="flex-item">Find Agent</div>
+           <a href="project ITI/index.html"> Get Loan</a>
+            <div class="flex-item">About Us</div>
+        </nav>
+        <button class="sign-up">Sign Up</button>
+    </header>
+
+    
+    <div class="page-title">
+        <h1>Mortgage Calculator</h1>
+    </div>
+
+    
+    <div class="main-container">
+
+        <!-- ===== الاله ===== -->
+        <div class="left-form">
+            <h2>Mortgage Calculator</h2>
+            <p class="lead">
+                A home loan calculator, such as Dreamer's, can be used to estimate your total mortgage payment,
+                including principal and interest, as well as estimates for additional costs such as PMI, property taxes,
+                home insurance, and HOA fees.
+            </p>
+
+            <label>Home Location</label>
+            <input type="text" placeholder="City">
+
+            <label>Home Price</label>
+            <input type="number" id="homePrice" value="1000000">
+
+            <label>Down Payment</label>
+            <input type="number" id="downPayment" value="200000">
+
+            <label>Loan Duration (Years)</label>
+            <input type="number" id="loanYears" value="30">
+
+            <label>Property Tax (monthly)</label>
+            <input type="number" id="propertyTax" value="1292">
+
+            <label>Interest Rate (%)</label>
+            <input type="number" id="interestRate" value="6.13">
+
+            <label>Home Insurance (monthly)</label>
+            <input type="number" id="homeInsurance" value="243">
+
+            <label>HOA Fees (monthly)</label>
+            <input type="number" id="hoaFees" value="0">
+
+            <label>Mortgage Insurance (monthly)</label>
+            <input type="number" id="mortgageInsurance" value="0">
+
+            <button onclick="calculateMortgage()">Calculate</button>
+        </div>
+
+        <!-- ===== الرسمه  ===== -->
+        <div class="right-chart">
+            <h3>Payment</h3>
+            <canvas id="paymentChart" width="300" height="300"></canvas>
+            <div id="paymentDetails"></div>
+        </div>
+    </div>
+
+    <div class="accordion outer-accordion">
+        <h2>Calculate mortgage payments</h2>
+        <p class="accordion-lead">
+            A home loan calculator, such as Dreamer's, can be used to estimate your total mortgage payment,
+            including principal and interest, as well as estimates for additional costs such as PMI, property taxes,
+            home insurance, and HOA fees.
+        </p>
+
+       
+        <div class="accordion-item">
+            <button class="accordion-header">Home Location <span class="plus">+</span></button>
+            <div class="accordion-content">
+                <p>
+                    A home loan calculator, such as Dreamer’s, can be used to estimate your total mortgage payment,
+                    including principal and interest, as well as estimates for additional costs such as PMI, property
+                    taxes, home insurance, and HOA fees.
+                </p>
+            </div>
+        </div>
+
+        
+        <div class="accordion-item">
+            <button class="accordion-header">Home Price <span class="plus">+</span></button>
+            <div class="accordion-content">
+                <p>Enter the purchase price of the home you're looking to buy.</p>
+            </div>
+        </div>
+
+        
+        <div class="accordion-item">
+            <button class="accordion-header">Down Payment <span class="plus">+</span></button>
+            <div class="accordion-content">
+                <p>How much you will pay upfront toward the home's purchase price.</p>
+            </div>
+        </div>
+
+       
+        <div class="accordion-item">
+            <button class="accordion-header">Interest Rate <span class="plus">+</span></button>
+            <div class="accordion-content">
+                <p>The annual interest rate for your mortgage, expressed as a percentage.</p>
+            </div>
+        </div>
+
+       
+        <div class="accordion-item">
+            <button class="accordion-header">PMI <span class="plus">+</span></button>
+            <div class="accordion-content">
+                <p>Private Mortgage Insurance (PMI) may be required if your down payment is less than 20%.</p>
+            </div>
+        </div>
+
+       
+        <div class="accordion-item">
+            <button class="accordion-header">Property Taxes <span class="plus">+</span></button>
+            <div class="accordion-content">
+                <p>Annual or monthly property taxes that will be part of your payment estimate.</p>
+            </div>
+        </div>
+
+      
+        <div class="accordion-item">
+            <button class="accordion-header">Home Insurance <span class="plus">+</span></button>
+            <div class="accordion-content">
+                <p>Estimate of yearly or monthly homeowners insurance costs included in your payment.</p>
+            </div>
+        </div>
+
+        
+        <div class="accordion-item">
+            <button class="accordion-header">HOA Dues <span class="plus">+</span></button>
+            <div class="accordion-content">
+                <p>Monthly homeowners association fees, if the property belongs to an HOA.</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="personalize-section">
+     <div class="personalize-content">
+       <h2>Personalize Help from Real Estate Agents</h2>
+       <p>Real estate agents can provide personalized help to their clients, allowing them to find the perfect home for their needs.</p>
+       
+       <div class="search-container">
+         <div class="search-bar-dark">
+           <div class="search-select-wrapper-dark">
+             <i class="fa-solid fa-user"></i>
+             <select>
+               <option>Agent</option>
+             </select>
+           </div>
+           <input type="text" placeholder="City, Zip, Address" />
+           <button type="button"><i class="fa-solid fa-magnifying-glass"></i></button>
+         </div>
+       </div>
+       
+       <div class="footer-links">
+         <div class="footer-column">
+           <h4>Join us Today:</h4>
+           <ul>
+             <li><a href="#">Become an Agent</a></li>
+             <li><a href="#">Get referrals</a></li>
+             <li><a href="#">Careers</a></li>
+           </ul>
+         </div>
+         <div class="footer-column">
+           <h4>Company:</h4>
+           <ul>
+             <li><a href="#">About Us</a></li>
+             <li><a href="#">Contact Us</a></li>
+             <li><a href="#">Privacy Policy</a></li>
+           </ul>
+         </div>
+         <div class="footer-column">
+           <h4>Resources:</h4>
+           <ul>
+             <li><a href="#">Education</a></li>
+             <li><a href="#">Press</a></li>
+             <li><a href="#">Seller and Buyer Info</a></li>
+           </ul>
+         </div>
+         <div class="footer-column">
+           <h4>Popular Market:</h4>
+           <ul>
+             <li><a href="#">Miami Real Estate</a></li>
+             <li><a href="#">Dallas Real Estate</a></li>
+             <li><a href="#">Los Angeles Real Estate</a></li>
+           </ul>
+         </div>
+       </div>
+     </div>
+   </section>
+   
+   <footer class="footer">
+     <div class="footer-content">
+       <h3>Find us</h3>
+       
+       <div class="social-icons">
+         <a href="#" class="social-icon"><i class="fa-brands fa-linkedin"></i></a>
+         <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+         <a href="#" class="social-icon"><i class="fa-brands fa-facebook"></i></a>
+         <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+         <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+       </div>
+       
+       <div class="copyright-text">
+         <p>Copyright © 2022 Dreamer Real Estate LLC. All rights reserved. The Dreamer® brand and logo are registered trademarks of Dreamer Real Estate LLC. At Dreamer Real Estate LLC, we fully support the principles of the Fair Housing Act and the Equal Opportunity Act. Each of our offices is independently owned and operated. While we strive to ensure that our listings are accurate, we cannot guarantee their reliability.</p>
+       </div>
+       
+       <div class="footer-divider"></div>
+       
+       <div class="footer-copyright">
+         <p>Copyright © 2022 Dreamer Real Estate LLC. All rights reserved.</p>
+       </div>
+     </div>
+   </footer>
+
+</body>
+</html>
