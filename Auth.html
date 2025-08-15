@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #logoutBtn {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="register">
+      <h2>Register</h2>
+      <input type="text" id="regUsername" placeholder="Username" />
+      <input type="password" id="regPassword" placeholder="Password" />
+      <button onclick="register()">Register</button>
+    </div>
+
+    <div id="login">
+      <h2>Login</h2>
+      <input type="text" id="loginUsername" placeholder="Username" />
+      <input type="password" id="loginPassword" placeholder="Password" />
+      <button onclick="login()">Login</button>
+    </div>
+
+    <h2>Account</h2>
+    <button id="logoutBtn" onclick="logout()">Log Out</button>
+
+    <p id="message"></p>
+
+    <script>
+      window.onload = function () {
+        checkLoginStatus();
+      };
+
+      function register() {
+        let username = document.getElementById("regUsername").value;
+        let password = document.getElementById("regPassword").value;
+
+        if (username && password) {
+          localStorage.setItem("username", username);
+          localStorage.setItem("password", password);
+          document.getElementById("message").innerText =
+            "Registration successful!";
+        } else {
+          document.getElementById("message").innerText =
+            "Please Enter all fields.";
+        }
+      }
+
+      function login() {
+        let username = document.getElementById("loginUsername").value;
+        let password = document.getElementById("loginPassword").value;
+        let storedUsername = localStorage.getItem("username");
+        let storedPassword = localStorage.getItem("password");
+        if (username === storedUsername && password === storedPassword) {
+          sessionStorage.setItem("loggedIn", true);
+          sessionStorage.setItem("currentUser", username);
+          document.getElementById("message").innerText = "Login successful!";
+          checkLoginStatus();
+        } else {
+          document.getElementById("message").innerText =
+            "Invalid username or password.";
+        }
+      }
+
+      function logout() {
+        sessionStorage.removeItem("loggedIn");
+        sessionStorage.removeItem("currentUser");
+        document.getElementById("message").innerText =
+          "You have been Logged out!";
+        checkLoginStatus();
+      }
+
+      function checkLoginStatus() {
+        let loggedIn = sessionStorage.getItem("loggedIn");
+        let currentUser = sessionStorage.getItem("currentUser");
+
+        if (loggedIn === "true") {
+          document.getElementById("logoutBtn").style.display = "inline-block";
+          document.getElementById("register").style.display = "none";
+          document.getElementById("login").style.display = "none";
+          document.getElementById(
+            "message"
+          ).innerText = `Welcome, ${currentUser}!`;
+        } else {
+          document.getElementById("logoutBtn").style.display = "none";
+          document.getElementById("register").style.display = "block";
+          document.getElementById("login").style.display = "block";
+
+          document.getElementById(
+            "message"
+          ).innerText = `You are not logged in.`;
+        }
+      }
+    </script>
+  </body>
+</html>
